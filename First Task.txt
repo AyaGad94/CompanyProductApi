@@ -1,0 +1,1 @@
+the task is to create  two tables with a relation between them using Code First, then perform a migration, and finally build an API that fetches data from both tables.
